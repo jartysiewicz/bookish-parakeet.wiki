@@ -1,11 +1,20 @@
-=== Source: 
+== Source: 
 
 https://github.com/risk-first/website/wiki/One-Size-Fits-No-One
 
-=== Key takeaways:
-. "All methodologies are based on fear. You try to set up habits to prevent your fears from becoming reality." (citation: Extreme Programming Explained, Kent Beck)
+== Key takeaways:
 
-. the notion of "Agency Risk":
+=== "All methodologies are based on fear. You try to set up habits to prevent your fears from becoming reality."
+
+citation: Extreme Programming Explained, Kent Beck
+
+This has interesting implcations:
+
+. methodologies are *overhead* that promise to mitigate certain types of risks but
+. the types of risks are selected based on the past experience of others. That can lead to a waste when we try to fight non existing problems or to disaster when some risks are left unmanaged. This can even cause reemision of the risks. E.g. the waterfall methodology was adopted to the software indriustry from construction. It mitigates, among the others, the risk of rework which is huge in construction were pouring the concrete is much easier than digging it out. On the other hand, when we employ waterfall to software industry it significantly increases the risk of rework due lack of knowledge in initial stages of the project.
+. project methodology should match the risks which are identified in the field. Author of original article brings up three vivid examples in chapter: https://github.com/risk-first/website/wiki/One-Size-Fits-No-One#methodological-failure[Methodological Failure]
+
+=== the notion of "Agency Risk":
 ____
 The risk that the management of a company will use its authority to benefit itself rather than shareholder. For instance, managers may elect to pay themselves higher salaries, which increases overhead, rather than to pay out extra profits as dividends. In a more sinister example, managers may steal the business' money.
 ____
