@@ -1,0 +1,19 @@
+=== Source: 
+
+https://github.com/risk-first/website/wiki/One-Size-Fits-No-One
+
+=== Key takeaways:
+. "All methodologies are based on fear. You try to set up habits to prevent your fears from becoming reality." (citation: Extreme Programming Explained, Kent Beck)
+
+. the notion of "Agency Risk":
+____
+The risk that the management of a company will use its authority to benefit itself rather than shareholder. For instance, managers may elect to pay themselves higher salaries, which increases overhead, rather than to pay out extra profits as dividends. In a more sinister example, managers may steal the business' money.
+____
+or 
+____
+The possibility a firm's managers will not act in the best interest of its stockholders. For example, if managers attempt to ensure their job tenure by making low-risk investment decisions, such decisions may penalize the firm's profitability and the stockholders' return. Likewise, managers may spend the firm's money to benefit themselves rather than stockholders.
+____
+
+
+
+
