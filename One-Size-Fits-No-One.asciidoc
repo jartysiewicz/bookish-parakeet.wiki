@@ -23,6 +23,10 @@ ____
 The possibility a firm's managers will not act in the best interest of its stockholders. For example, if managers attempt to ensure their job tenure by making low-risk investment decisions, such decisions may penalize the firm's profitability and the stockholders' return. Likewise, managers may spend the firm's money to benefit themselves rather than stockholders.
 ____
 
+== Afterthoughts
 
+=== Usefulness of the waterfall
+
+There are no doubts that the waterfall is beloved by corporations acting as a purchaser. But it can serve well for the seller at the beginning of the project. In analogy to the construction, the software industry also has "pouring concrete for the fundaments" tasks. The things as selecting languages, frameworks, database vendors, infrastructure (servers, cloud providers) can be examples that fall into this category.
 
 
